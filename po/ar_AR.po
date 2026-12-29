@@ -185,7 +185,6 @@ msgid "Regenerate backtrace"
 msgstr "إعادة إنشاء سجلات الأخطاء"
 
 #: ../gtk/data/CrashHandler.ui.h:2
-#, fuzzy
 msgid ""
 "<b>The application has crashed</b>\n"
 "\n"
@@ -195,12 +194,12 @@ msgid ""
 "doing before the application crashed. Also, include the information below. "
 "Thank you."
 msgstr ""
-"<b>لقد انهار التطبيق</b>\n"
+"<b>انهار البرنامج</b>\n"
 "\n"
-"عذرا لهذا الإزعاج. للمساعدة في تحسين التطبيق، فضلا ضغ في اعتبارك الإبلاغ عن "
-"المشكلة إلى <a href=\"mailto:manisandro@gmail.com?"
-"subject=gImageReader%20Crash\">manisandro@gmail.com</a>. لطفا حاول وصف ما "
-"كنت تفعله قبل انهيار التطبيق، أيضا أرفق هذه البيانات بالأسفل، شكرا لك."
+"نعتذر عن الإزعاج. للمساعدة في تحسين البرنامج، يُرجى الإبلاغ عن المشكلة في <a "
+"href=\"https://github.com/manisandro/gImageReader/issues\">صفحة تتبّع "
+"الأخطاء</a>. يُرجى وصف ما كنت تفعله قبل انهيار البرنامج، وإرفاق المعلومات "
+"أدناه. شكرًا لك."
 
 #: ../gtk/data/CrashHandler.ui.h:5
 msgid ""
@@ -479,7 +478,7 @@ msgstr "مجال الصفحات:"
 
 #: ../gtk/data/MainWindow.ui.h:51
 msgid "<small><b>Example:</b> 1-10, 13, 14-18</small>"
-msgstr "<small><b>مثال:</b>1-11,13, 15-19</small>"
+msgstr "<small><b>مثال:</b> 1-10, 13, 14-18</small>"
 
 #: ../gtk/data/MainWindow.ui.h:52 ../qt/data/PageRangeDialog.ui.h:4
 msgid "Recognition area:"
@@ -1051,7 +1050,7 @@ msgstr "التعرف الضوئي للكل"
 
 #: ../gtk/src/DisplayerToolSelect.cc:146 ../qt/src/DisplayerToolSelect.cc:142
 msgid "Recognize selection"
-msgstr "التعرف الضوئي للمحدد فقظ"
+msgstr "التعرف الضوئي للمحدد فقط"
 
 #: ../gtk/src/DisplayerToolSelect.cc:187 ../qt/src/DisplayerToolSelect.cc:183
 msgid "Performing layout analysis"
@@ -1108,7 +1107,7 @@ msgstr "تصويري"
 
 #: ../gtk/src/hocr/HOCRDocument.cc:812 ../qt/src/hocr/HOCRDocument.cc:704
 msgid "Separator"
-msgstr ""
+msgstr "فاصل"
 
 #: ../gtk/src/hocr/HOCROdtExporter.cc:63 ../gtk/src/hocr/HOCROdtExporter.cc:328
 #: ../gtk/src/hocr/HOCRPdfExporter.cc:142
@@ -1127,9 +1126,8 @@ msgid "Exporting to ODT..."
 msgstr "تصدير بصيغة ODT وورد..."
 
 #: ../gtk/src/hocr/HOCRPdfExporter.cc:72 ../qt/src/hocr/HOCRPdfExporter.cc:81
-#, fuzzy
 msgid "Failed to initialize export backend"
-msgstr "فشل في تهيئة المسح الضوئي."
+msgstr "تعذّر تشغيل محرك التصدير"
 
 #: ../gtk/src/hocr/HOCRPdfExporter.cc:77 ../qt/src/hocr/HOCRPdfExporter.cc:86
 msgid "The operation was cancelled"
@@ -1466,7 +1464,7 @@ msgstr ""
 "</td><td>ضبط حافة المربع المحيط الأيسر</td></tr><tr><td>Ctrl+Shift+"
 "{Left,Right}</td><td>ضبط حافة المربع المحيط الأيمن</td></tr><tr><td>Ctrl+"
 "{Up,Down}</td><td>ضبط حافة المربع المحيط العلوي</td></tr><tr><td>Ctrl+Shift+"
-"{Up,Down}</td><td>ضبط حافة المربع المحيط الأيسر</td></tr><tr><td>Ctrl++</"
+"{Up,Down}</td><td>ضبط حافة المربع المحيط السفلية</td></tr><tr><td>Ctrl++</"
 "td><td>تكبير حجم الخط</td></tr><tr><td>Ctrl+-</td><td>تصغير حجم الخط</td></"
 "tr></table>"
 
@@ -1502,7 +1500,7 @@ msgstr "نسخة جديدة"
 
 #: ../gtk/src/MainWindow.cc:485 ../qt/src/MainWindow.cc:478
 msgid "gImageReader %1 is available"
-msgstr "gImageReader ٪1 متاح"
+msgstr "gImageReader %1 متاح"
 
 #: ../gtk/src/MainWindow.cc:486 ../qt/src/MainWindow.cc:479
 msgid "Download"
@@ -1790,7 +1788,7 @@ msgstr "جارٍ التعرف الضوئي..."
 
 #: ../gtk/src/Recognizer.cc:356 ../qt/src/Recognizer.cc:370
 msgid "- %1:%2: failed to render page"
-msgstr "- %1:%2: فضل في عرض الصفحة"
+msgstr "- %1:%2: فشل في عرض الصفحة"
 
 #: ../gtk/src/Recognizer.cc:368 ../qt/src/Recognizer.cc:383
 msgid "- %1: output already exists, skipping"
@@ -1824,7 +1822,7 @@ msgstr "غير قادر على الاتصال بالماسح الضوئي"
 #: ../qt/src/scanner/ScannerSane.cc:243 ../qt/src/scanner/ScannerSane.cc:251
 #: ../qt/src/scanner/ScannerSane.cc:259 ../qt/src/scanner/ScannerSane.cc:265
 msgid "The selected scan source is not available on this device"
-msgstr ""
+msgstr "مصدر المسح الضوئي المحدد غير متاح في هذا الجهاز"
 
 #: ../gtk/src/scanner/ScannerSane.cc:417 ../gtk/src/scanner/ScannerTwain.cc:266
 #: ../gtk/src/scanner/ScannerTwain.cc:291 ../qt/src/scanner/ScannerSane.cc:415
@@ -1912,17 +1910,16 @@ msgstr "خطأ في لقطة الشاشة"
 #: ../gtk/src/SourceManager.cc:323 ../gtk/src/SourceManager.cc:386
 #: ../gtk/src/SourceManager.cc:394 ../qt/src/SourceManager.cc:344
 #: ../qt/src/SourceManager.cc:392 ../qt/src/SourceManager.cc:398
-#, fuzzy
 msgid "Failed to take screenshot: %1"
-msgstr "خطأ أثناء التقاط الشاشة."
+msgstr "فشل التقاط لقطة الشاشة: %1"
 
 #: ../gtk/src/SourceManager.cc:323 ../qt/src/SourceManager.cc:344
 msgid "xdg-desktop-portal not available"
-msgstr ""
+msgstr "خدمة xdg-desktop-portal غير متاحة"
 
 #: ../gtk/src/SourceManager.cc:338 ../qt/src/SourceManager.cc:355
 msgid "Grabbing screenshot..."
-msgstr ""
+msgstr "جارٍ التقاط لقطة الشاشة..."
 
 #: ../gtk/src/SourceManager.cc:360 ../gtk/src/SourceManager.cc:366
 #: ../qt/src/SourceManager.cc:378
@@ -1932,15 +1929,15 @@ msgstr "خطأ أثناء التقاط الشاشة."
 #: ../gtk/src/SourceManager.cc:370 ../gtk/src/SourceManager.cc:401
 #: ../qt/src/SourceManager.cc:382 ../qt/src/SourceManager.cc:403
 msgid "Screenshot %1"
-msgstr "لطقة شاشة %1"
+msgstr "لقطة شاشة %1"
 
 #: ../gtk/src/SourceManager.cc:386 ../qt/src/SourceManager.cc:392
 msgid "Cancelled or denied"
-msgstr ""
+msgstr "أُلغي الطلب أو رُفض"
 
 #: ../gtk/src/SourceManager.cc:394 ../qt/src/SourceManager.cc:398
 msgid "Invalid screenshot URI"
-msgstr ""
+msgstr "عنوان لقطة الشاشة غير صالح"
 
 #: ../gtk/src/SourceManager.cc:407 ../qt/src/SourceManager.cc:409
 msgid "Saving image..."
@@ -2131,20 +2128,20 @@ msgid "About gImageReader"
 msgstr "نبذة عن برنامج gImageReader"
 
 #: ../qt/data/AboutDialog.ui.h:3
-#, fuzzy
 msgid ""
 "&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;p&gt;A "
 "graphical frontend to tesseract-ocr&lt;/p&gt;&lt;p&gt;&lt;a "
 "href=&quot;https://github.com/manisandro/gImageReader/&quot;&gt;Website&lt;/"
 "a&gt;&lt;/p&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;"
 msgstr ""
-"<html><head/><body><p>&nbsp;</p><p>واجهة امامية لمحرك التعرف الضوئي "
-"tesseract</p><p><a href=\"https://github.com/manisandro/gImageReader/\">موقع "
-"الويب</a></p><p>&nbsp;</p></body></html>"
+"&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;p&gt;"
+"واجهة رسومية لمحرك tesseract-ocr&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://"
+"github.com/manisandro/gImageReader/&quot;&gt;الموقع&lt;/a&gt;&lt;/p&gt;&lt;"
+"p&gt;&amp;nbsp;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;"
 
 #: ../qt/data/AboutDialog.ui.h:4
 msgid "Credits"
-msgstr "المحسوبية"
+msgstr "المساهمون"
 
 #: ../qt/data/AboutDialog.ui.h:5
 msgid "License"
@@ -2171,7 +2168,6 @@ msgid "Text file encoding:"
 msgstr "ترميز الملف النصي:"
 
 #: ../qt/data/CrashHandler.ui.h:1
-#, fuzzy
 msgid ""
 "&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-"
 "weight:600;&quot;&gt;The application has crashed&lt;/span&gt;&lt;/"
@@ -2182,15 +2178,14 @@ msgid ""
 "application crashed. Also, include the information below. Thank you.&lt;/"
 "p&gt;&lt;/body&gt;&lt;/html&gt;"
 msgstr ""
-"<html><head/><body><p><span style=\" font-weight:600;\">حدث خطأ في البرنامج</"
-"span></p><p>نعتذر لكم، لتطوير البرنامج يرجى التبليغ عن هذه المشكلة لـ <a "
-"href=\"mailto:manisandro@gmail.com?"
-"subject=gImageReader%20Crash\">manisandro@gmail.com</a>. فضلا قم بتوضيح ما "
-"كنت تعمله قبيل حدوث الخطأ. قم بإلحاق هذه البيانات أيضا بالأسفل. شكراً لك.</"
-"p></body></html>"
+"&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-"
+"weight:600;&quot;&gt;انهار البرنامج&lt;/span&gt;&lt;/p&gt;&lt;p&gt;نعتذر عن "
+"الإزعاج. للمساعدة في تحسين البرنامج، يُرجى الإبلاغ عن المشكلة في &lt;a "
+"href=&quot;https://github.com/manisandro/gImageReader/issues&quot;&gt;صفحة "
+"تتبّع الأخطاء&lt;/a&gt;. يُرجى وصف ما كنت تفعله قبل انهيار البرنامج، وإرفاق "
+"المعلومات أدناه. شكرًا لك.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;"
 
 #: ../qt/data/CrashHandler.ui.h:2
-#, fuzzy
 msgid ""
 "&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-"
 "weight:600;&quot;&gt;Tesseract has aborted&lt;/span&gt;&lt;/"
@@ -2200,12 +2195,13 @@ msgid ""
 "p&gt;&lt;p&gt;The stacktrace below may provide additional information about "
 "where the crash occurred.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;"
 msgstr ""
-"<html><head/><body><p><span style=\" font-weight:600;\">فشل Tesseract في "
-"العمل</span></p><p>Tesseract (محرك التعرف الضوئي على الأحرف) توقف عن العمل "
-"خلال التعرف على النصوص. قد يحدث هذا إذا كانت البيانات التدريبية تالفة او غير "
-"متوافقة مع اصدار Tesseract المستخدم حالياً, أو بسبب خطأ في Tesseract نفسه.</"
-"p><p>قد توفر بيانات تتبع البرنامج (Stacktrace) معلومات إضافية حول مكان حدوث "
-"العطل.</p></body></html>"
+"&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-"
+"weight:600;&quot;&gt;توقف Tesseract عن العمل&lt;/span&gt;&lt;/p&gt;&lt;p&gt;"
+"توقف Tesseract (محرك التعرف الضوئي) عن العمل أثناء التعرف على النص. قد يحدث "
+"هذا إذا كانت بيانات التدريب المستخدمة تالفة أو غير متوافقة مع إصدار "
+"Tesseract المستخدم، أو بسبب خطأ في Tesseract نفسه.&lt;/p&gt;&lt;p&gt;قد "
+"يعطيك سجل التتبع أدناه معلومات إضافية عن مكان حدوث العطل.&lt;/p&gt;&lt;/"
+"body&gt;&lt;/html&gt;"
 
 #: ../qt/data/MainWindow.ui.h:18
 msgid "Flatbed"
@@ -2268,9 +2264,8 @@ msgid "Toggle Output Pane"
 msgstr "اظهار / إخفاء شاشة المخرجات"
 
 #: ../qt/data/PageRangeDialog.ui.h:3
-#, fuzzy
 msgid "&lt;small&gt;&lt;b&gt;Example:&lt;/b&gt; 1-10, 13, 14-18&lt;/small&gt;"
-msgstr "<small><b>مثال:</b>1-11,13, 15-19</small>"
+msgstr "&lt;small&gt;&lt;b&gt;مثال:&lt;/b&gt; 1-10, 13, 14-18&lt;/small&gt;"
 
 #: ../qt/data/PdfExportWidget.ui.h:4
 msgid "Backend:"
@@ -2301,101 +2296,92 @@ msgstr ""
 "html>"
 
 #: ../qt/src/hocr/HOCRProofReadWidget.cc:480
-#, fuzzy
 msgid "Next field"
-msgstr "ملفات نصية txt"
+msgstr "الحقل التالي"
 
 #: ../qt/src/hocr/HOCRProofReadWidget.cc:481
-#, fuzzy
 msgid "Previous field"
-msgstr "السابق (Shift+F3)"
+msgstr "الحقل السابق"
 
 #: ../qt/src/hocr/HOCRProofReadWidget.cc:482
-#, fuzzy
 msgid "Next line"
-msgstr "سطر النصّ"
+msgstr "السطر التالي"
 
 #: ../qt/src/hocr/HOCRProofReadWidget.cc:483
-#, fuzzy
 msgid "Previous line"
-msgstr "السابق (Shift+F3)"
+msgstr "السطر السابق"
 
 #: ../qt/src/hocr/HOCRProofReadWidget.cc:484
-#, fuzzy
 msgid "Spelling suggestions"
-msgstr "لا توجد اقتراحات"
+msgstr "اقتراحات إملائية"
 
 #: ../qt/src/hocr/HOCRProofReadWidget.cc:485
-#, fuzzy
 msgid "Add word to dictionary"
-msgstr "إضافة إلى القاموس"
+msgstr "إضافة الكلمة إلى القاموس"
 
 #: ../qt/src/hocr/HOCRProofReadWidget.cc:486
 msgid "Toggle bold"
-msgstr ""
+msgstr "تفعيل الخط الغامق أو إلغاؤه"
 
 #: ../qt/src/hocr/HOCRProofReadWidget.cc:487
 msgid "Toggle italic"
-msgstr ""
+msgstr "تفعيل الخط المائل أو إلغاؤه"
 
 #: ../qt/src/hocr/HOCRProofReadWidget.cc:488
 msgid "Divide word at cursor position"
-msgstr ""
+msgstr "تقسيم الكلمة عند موضع المؤشر"
 
 #: ../qt/src/hocr/HOCRProofReadWidget.cc:489
 msgid "Merge with previous word"
-msgstr ""
+msgstr "دمج مع الكلمة السابقة"
 
 #: ../qt/src/hocr/HOCRProofReadWidget.cc:490
 msgid "Merge with next word"
-msgstr ""
+msgstr "دمج مع الكلمة التالية"
 
 #: ../qt/src/hocr/HOCRProofReadWidget.cc:491
-#, fuzzy
 msgid "Delete word"
-msgstr "حذف"
+msgstr "حذف الكلمة"
 
 #: ../qt/src/hocr/HOCRProofReadWidget.cc:492
 msgid "Move the bounding box up"
-msgstr ""
+msgstr "تحريك المربع المحيط إلى الأعلى"
 
 #: ../qt/src/hocr/HOCRProofReadWidget.cc:493
 msgid "Move the bounding box down"
-msgstr ""
+msgstr "تحريك المربع المحيط إلى الأسفل"
 
 #: ../qt/src/hocr/HOCRProofReadWidget.cc:494
 msgid "Move the bounding box left"
-msgstr ""
+msgstr "تحريك المربع المحيط إلى اليسار"
 
 #: ../qt/src/hocr/HOCRProofReadWidget.cc:495
 msgid "Move the bounding box right"
-msgstr ""
+msgstr "تحريك المربع المحيط إلى اليمين"
 
 #: ../qt/src/hocr/HOCRProofReadWidget.cc:496
 msgid "Shrink the bounding box vertically"
-msgstr ""
+msgstr "تصغير المربع المحيط عموديًا"
 
 #: ../qt/src/hocr/HOCRProofReadWidget.cc:497
 msgid "Enlarge the bounding box vertically"
-msgstr ""
+msgstr "تكبير المربع المحيط عموديًا"
 
 #: ../qt/src/hocr/HOCRProofReadWidget.cc:498
 msgid "Shrink the bounding box horizontally"
-msgstr ""
+msgstr "تصغير المربع المحيط أفقيًا"
 
 #: ../qt/src/hocr/HOCRProofReadWidget.cc:499
 msgid "Enlarge the bounding box horizontally"
-msgstr ""
+msgstr "تكبير المربع المحيط أفقيًا"
 
 #: ../qt/src/hocr/HOCRProofReadWidget.cc:500
-#, fuzzy
 msgid "Increase font size"
-msgstr "تحديد حجم الخط:"
+msgstr "تكبير حجم الخط"
 
 #: ../qt/src/hocr/HOCRProofReadWidget.cc:501
-#, fuzzy
 msgid "Decrease font size"
-msgstr "تحديد حجم الخط:"
+msgstr "تصغير حجم الخط"
 
 #: ../qt/src/hocr/Ui_OutputEditorHOCR.hh:90
 #: ../qt/src/hocr/Ui_OutputEditorHOCR.hh:91
